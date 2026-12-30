@@ -3,6 +3,8 @@
 
 # MiniFPS 1.1
 
+Разработчик — [Владимир Шитов](https://github.com/ShitovVladimir)
+
 **Счётчик FPS и график частоты кадров поверх игры**
 
 [Скачать для Windows x64](https://github.com/ShitovVladimir/MiniFPS/releases/download/v1.1.0/MiniFPS-1.1-Windows.zip) · [Все загрузки](https://github.com/ShitovVladimir/MiniFPS/releases/tag/v1.1.0)
